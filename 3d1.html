@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Animation - Designer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    
+    <!-- 3D Background Animation -->
+    <div class="bg-3d-container">
+        <div class="scene">
+            <div class="cube">
+                <div class="cube-face front"></div>
+                <div class="cube-face back"></div>
+                <div class="cube-face right"></div>
+                <div class="cube-face left"></div>
+                <div class="cube-face top"></div>
+                <div class="cube-face bottom"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">PORTFOLIO<span>.</span></a>
+        
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu">
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#graphic-design" class="nav-link">Graphic Design</a></li>
+          <li><a href="index.html#motion" class="nav-link">Motion</a></li>
+          <li><a href="index.html#3d" class="nav-link">3D</a></li>
+          <li><a href="index.html#web" class="nav-link">Web</a></li>
+          <li><a href="index.html#contact" class="nav-btn">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Project Header -->
+    <section class="section section-transparent" style="padding-top: 120px;">
+      <div class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        <h1 class="project-title">3D Animation & Renders</h1>
+        <p class="project-subtitle">Blender / Cinema 4D / Maya</p>
+        <p class="project-description">
+          Welcome to my dimension. Here you will find a collection of 3D renders, character animations, 
+          and abstract motion design. Click on the thumbnails below to watch the breakdown videos and final renders.
+        </p>
+      </div>
+    </section>
+
+    <!-- Media Section (Video Gallery) -->
+    <section class="section section-transparent">
+      <div class="container">
+        <h2 class="section-title">Animation Gallery</h2>
+        <div class="video-grid">
+          
+          <!-- Video Item 1 (Abstract) -->
+          <div class="video-item" data-youtube-id="3tmd-ClpJxA">
+            <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/3tmd-ClpJxA/maxresdefault.jpg" alt="3D Abstract">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Abstract Loops</h3>
+          </div>
+
+          <!-- Video Item 2 (Character) -->
+          <div class="video-item" data-youtube-id="C_5aWJ7TqNs">
+            <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/C_5aWJ7TqNs/maxresdefault.jpg" alt="Character Animation">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Character Rigging</h3>
+          </div>
+
+          <!-- Video Item 3 (Product) -->
+          <div class="video-item" data-youtube-id="0pThnRneDjw">
+            <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/0pThnRneDjw/maxresdefault.jpg" alt="Product Design">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Product Visualization</h3>
+          </div>
+
+          <!-- Video Item 4 (Environment) -->
+          <div class="video-item" data-youtube-id="LXb3EKWsInQ">
+            <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/LXb3EKWsInQ/maxresdefault.jpg" alt="Environment">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Environment Design</h3>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Lightbox Modal -->
+    <div id="video-lightbox" class="lightbox">
+      <span class="lightbox-close" id="video-close">&times;</span>
+      <div class="video-wrapper">
+         <iframe id="youtube-frame" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" style="background: rgba(0,0,0,0.8);">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>Let's work together</h3>
+            <p>Have a project in mind? I'm available for freelance work and collaborations.</p>
+            <a href="mailto:hello@example.com" class="email-link">hello@example.com</a>
+          </div>
+          <div class="footer-socials">
+            <h4>Follow Me</h4>
+            <div class="social-icons">
+              <a href="#">IG</a>
+              <a href="#">LN</a>
+              <a href="#">GH</a>
+              <a href="#">TW</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Modern Portfolio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

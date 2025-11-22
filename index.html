@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Designer Portfolio</title>
+    <link rel="stylesheet" href="./public/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">PORTFOLIO<span>.</span></a>
+        
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="./public/project1.html" class="nav-link">Graphic Design</a></li>
+          <li><a href="./public/video1.html" class="nav-link">Videos</a></li>
+          <li><a href="./public/video2.html" class="nav-link">3D</a></li>
+          <li><a href="#contact" class="nav-btn">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-bg-circle purple"></div>
+      <div class="hero-bg-circle blue"></div>
+      
+      <div class="hero-content">
+        <h2 class="hero-subtitle">Graphic Designer & Web Developer</h2>
+        <h1 class="hero-title">Abdullah <span class="text-gradient">YILMAZ</span></h1>
+        <p class="hero-description">
+          Crafting immersive digital experiences through motion, design, and code.
+        </p>
+        <div class="hero-buttons">
+          <a href="#graphic-design" class="btn btn-primary">View Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        ↓
+      </div>
+    </header>
+
+    <!-- About Me -->
+    <section id="about" class="section section-dark">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-glow"></div>
+            <!-- CHANGE ABOUT IMAGE HERE -->
+            <img src="./public/assets/profile_photo.png"  alt="Profile" class="about-img">
+          </div>
+          <div class="about-content">
+            <h3>Creative Visionary & Tech Enthusiast</h3>
+            <p class="about-text">
+                I am a passionate multi-disciplinary designer with over 5 years of experience in the creative industry. 
+              My journey started with traditional graphic design, but my curiosity led me to explore motion graphics, website design/coding, 
+              3D modeling, and video editing. I believe that good design is not just about how things look, 
+              but how they work and how they make people feel. I am constantly learning new tools and technologies to push 
+              the boundaries of digital art.
+            </p>
+            <div class="about-actions">
+               <a href="#contact" class="btn btn-primary">Contact Me</a>
+               <a href="#graphic-design" class="btn btn-outline">View Work</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Graphic Design -->
+    <section id="graphic-design" class="section section-card">
+      <div class="container">
+        <h2 class="section-title">Graphic Design</h2>
+        <p class="section-subtitle">Branding, Typography, and Print Design</p>
+        <p class="section-desc">A collection of brand identity projects, logotypes, and marketing materials designed to communicate clear visual messages.</p>
+        
+        <div class="grid-container">
+          
+          <!-- Card 1 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/a1.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/project1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Social Media Design</h3>
+                <p class="card-desc">Creative and engaging social media visuals crafted to enhance brand presence, boost interaction, and maintain a cohesive online identity across platforms.</p>
+            </div>
+            <div class="card-line"></div>
+            
+          </div>
+
+          <!-- Card 2 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+         <img src="./public/assets/a2.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/project1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Website Banner</h3>
+                <p class="card-desc">A modern, high-impact website banner designed to capture attention instantly while communicating key messages clearly and effectively.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/a3.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/project1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Ad Design</h3>
+                <p class="card-desc">A polished advertising layout created to stand out across digital and print channels, featuring strong visuals and persuasive composition to drive audience action.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+        </div>
+      </div>
+       <div class="hero-buttons" style="margin-top: 25px;">
+          <a href="./public/project1.html" class="btn btn-primary">View All</a>
+        </div>
+    </section>
+
+    <!-- Video Editing & Motion -->
+    <section id="motion" class="section section-dark">
+      <div class="container">
+        <h2 class="section-title">Video Editing & Motion</h2>
+        <p class="section-subtitle">Bringing stories to life through movement</p>
+        <p class="section-desc">Dynamic motion graphics and professional video editing for commercials, social media, and narrative storytelling.</p>
+        
+        <div class="grid-container">
+          
+          <!-- Card 1 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/b2.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/video1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Product Videos</h3>
+                <p class="card-desc">High-quality product showcase edits highlighting features, details, and real-world use through clean visuals and dynamic pacing.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+               <img src="./public/assets/b1.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/video1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Motion Graphics</h3>
+                <p class="card-desc">Engaging animated graphics designed to communicate ideas clearly, combining smooth transitions, typography, and visual storytelling..</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/b3.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/video1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Explainer Videos</h3>
+                <p class="card-desc">Clear and engaging video content designed to break down complex ideas into simple, visually compelling stories using animation, motion design, and concise messaging.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+        </div>
+      </div>
+       <div class="hero-buttons" style="margin-top: 25px;">
+          <a href="./public/video1.html" class="btn btn-primary">View All</a>
+        </div>
+    </section>
+
+    <!-- 3D Animation -->
+    <section id="3d" class="section section-card">
+      <div class="container">
+        <h2 class="section-title">3D Animation</h2>
+        <p class="section-subtitle">Exploring depth, texture, and lighting</p>
+        <p class="section-desc">Immersive 3D renders and animations focusing on realistic lighting, texturing, and character design.</p>
+        
+        <div class="grid-container">
+          
+          <!-- Card 1 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/c1.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/video2.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">3D Product Animation</h3>
+                <p class="card-desc">High-quality 3D animations showcasing product features, materials, and functionality with precise modeling and dynamic rendering.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/c2.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/video2.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Environment Animation</h3>
+                <p class="card-desc">Cinematic 3D environments brought to life with realistic lighting, atmospheric effects, and smooth camera movement to create immersive visual worlds.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="project-card">
+            <div class="card-image">
+                <!-- CHANGE IMAGE HERE -->
+                <img src="./public/assets/c3.png" alt="Minimalist Brand Identity" loading="lazy">
+                <div class="card-overlay">
+                    <a href="./public/video2.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Mechanic Simulations</h3>
+                <p class="card-desc">Accurate physics-based simulations demonstrating mechanical motion, interactions, and functionality for engineering, product testing, or visual demonstrations.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+        </div>
+      </div>
+       <div class="hero-buttons" style="margin-top: 25px;">
+          <a href="./public/video2.html" class="btn btn-primary">View All</a>
+        </div>
+    </section>
+
+    <!-- Website Design -->
+    <section id="web" class="section section-dark">
+      <div class="container">
+        <h2 class="section-title">Web Design & Coding</h2>
+        <p class="section-subtitle">Functional, responsive, and aesthetic interfaces</p>
+        <p class="section-desc">Modern web experiences built with clean code and user-centric design principles.</p>
+        <!-- Website Design 
+
+        <div class="grid-container">
+           
+          
+          <div class="project-card">
+            <div class="card-image">
+                
+                <img src="assets/wd-1.jpg"  alt="E-Commerce Dashboard" loading="lazy">
+                <div class="card-overlay">
+                    <a href="project1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">E-Commerce Dashboard</h3>
+                <p class="card-desc">UI design and React implementation for a sales analytics dashboard.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          
+          <div class="project-card">
+            <div class="card-image">
+               
+                <img src="assets/wd-2.jpg"  alt="Architect Portfolio" loading="lazy">
+                <div class="card-overlay">
+                    <a href="project1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Architect Portfolio</h3>
+                <p class="card-desc">Minimalist website design focusing on large imagery and whitespace.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+          
+          <div class="project-card">
+            <div class="card-image">
+                
+                <img src="assets/wd-3.jpg"  alt="Restaurant Landing Page" loading="lazy">
+                <div class="card-overlay">
+                    <a href="project1.html" class="preview-btn">View Project</a>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Restaurant Landing Page</h3>
+                <p class="card-desc">Responsive landing page with reservation booking system integration.</p>
+            </div>
+            <div class="card-line"></div>
+          </div>
+
+        </div>
+      </div>
+       <div class="hero-buttons" style="margin-top: 25px;">
+          <a href="#graphic-design" class="btn btn-primary">View All</a>
+        </div>
+     -->
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>Let's work together</h3>
+            <p>Have a project in mind? I'm available for freelance work and collaborations. Let's create something amazing.</p>
+            <a href="mailto:abdullah1ylmz@gmail.com" class="email-link">abdullah1ylmz@gmail.com</a>
+          </div>
+          <div class="footer-socials">
+            <h4>Follow Me</h4>
+            <div class="social-icons">
+              
+              <a href="http://www.linkedin.com/in/abdullahyilmaz98">LINKEDIN</a>
+              <a href="http://www.behance.net/abdullahyilmaz7">BEHANCE</a>
+              
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 ABDULLAH YILMAZ Portfolio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

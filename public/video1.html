@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Projects - Designer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    
+  <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="../index.html" class="logo">PORTFOLIO<span>.</span></a>
+        
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">About</a></li>
+          <li><a href="project1.html" class="nav-link">Graphic Design</a></li>
+          <li><a href="video1.html" class="nav-link">Videos</a></li>
+          <li><a href="video2.html" class="nav-link">3D</a></li>
+          <li><a href="#contact" class="nav-btn">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Project Header -->
+    <section class="section section-dark" style="padding-top: 120px;">
+      <div class="container">
+        <a href="../index.html" class="back-link">← Back to Home</a>
+        <h1 class="project-title">Video Editing / Motion Design</h1>
+        <p class="project-subtitle">CREATIVE VIDEOS</p>
+        <p class="project-description">
+          A curated collection of my best motion graphics work and video editing projects. 
+          These videos showcase my ability to handle complex compositing, kinetic typography, 
+          and narrative editing for various clients ranging from tech startups to lifestyle brands.
+        </p>
+      </div>
+    </section>
+
+    <!-- Media Section (Video Gallery) -->
+    <section class="section section-card">
+      <div class="container">
+        <h2 class="section-title">Video Gallery</h2>
+        <div class="video-grid">
+          
+          <!-- Video Item 1 -->
+          <div class="video-item" data-video-src="assets/video1.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video1_cover.png" alt="Nature Cinematic">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Social Media Trends</h3>
+          </div>
+
+          <!-- Video Item 2 -->
+          <div class="video-item" data-video-src="assets/video2.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video2_cover.png" alt="Design Concept">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Product Promotions</h3>
+          </div>
+
+          <!-- Video Item 3 -->
+          <div class="video-item" data-video-src="assets/video3.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video3_cover.png" alt="Showreel 2024">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Product Promotions</h3>
+          </div>
+
+          <!-- Video Item 4 -->
+          <div class="video-item" data-video-src="assets/video4.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video4_cover.png" alt="Python Animation">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Event Videos</h3>
+          </div>
+
+          <!-- Video Item 5 -->
+          <div class="video-item" data-video-src="assets/video5.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video5_cover.png" alt="Python Animation">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Website Announcement</h3>
+          </div>
+
+          <!-- Video Item 6 -->
+          <div class="video-item" data-video-src="assets/video6.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video6_cover.png" alt="Python Animation">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Father's Day Video</h3>
+          </div>
+
+          <!-- Video Item 7 -->
+          <div class="video-item" data-video-src="assets/video7.mp4">
+            <div class="video-thumb">
+                <img src="./assets/video7_cover.png" alt="Python Animation">
+                <div class="play-overlay">
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+            <h3 class="video-title">Mother's Day Video</h3>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Lightbox Modal -->
+    <div id="video-lightbox" class="lightbox">
+      <span class="lightbox-close" id="video-close">&times;</span>
+      <div class="video-wrapper">
+         <!-- HTML5 Video Player for Local Assets -->
+         <video id="local-video" controls controlsList="nodownload">
+             Your browser does not support the video tag.
+         </video>
+      </div>
+    </div>
+<div class="hero-buttons" style="margin-top: 50px; margin-bottom: 50px;">
+          <a href="video2.html" class="btn btn-primary">Don't Forget to Check 3D VIDEOS</a>
+        </div>
+ <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>Let's work together</h3>
+            <p>Have a project in mind? I'm available for freelance work and collaborations. Let's create something amazing.</p>
+            <a href="mailto:abdullah1ylmz@gmail.com" class="email-link">abdullah1ylmz@gmail.com</a>
+          </div>
+          <div class="footer-socials">
+            <h4>Follow Me</h4>
+            <div class="social-icons">
+              
+              <a href="http://www.linkedin.com/in/abdullahyilmaz98">LINKEDIN</a>
+              <a href="http://www.behance.net/abdullahyilmaz7">BEHANCE</a>
+              
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 ABDULLAH YILMAZ Portfolio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
